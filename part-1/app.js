@@ -9,7 +9,7 @@ alert(`wow! ${name}, ${color} is a beautiful color`);
 
 let number1=+prompt("put a number for addition");
 let number2=+prompt("put a number for addition");
-console.log(number1+number2);
+console.log(`${number1}+${number2} =`,number1+number2);
 
 let country=prompt(`which country do you belong to ${name}`);
 let hobbies=prompt("what are your hobbies");
